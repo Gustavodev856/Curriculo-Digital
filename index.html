@@ -1,92 +1,185 @@
-<!doctype html>
-<html lang="pt-br">
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Gustavo Vasconcelos — Currículo</title>
-  <link rel="stylesheet" href="index.css">
-</head>
-<body>
-  <main class="page grid">
-    <header class="card">
-      <div>
-        <div class="name">GUSTAVO VASCONCELOS DO NASCIMENTO JÚNIOR</div>
-        <div class="tag">Desenvolvedor Front-End</div>
-      </div>
-      <nav class="contact">
-        <a href="mailto:gvasconvelos2021@gmail.com" aria-label="E-mail">📧 E-mail</a>
-        <a href="tel:+5581973363684" aria-label="Telefone">📞 (81) 97336-3684</a>
-        <a href="https://www.linkedin.com/in/gustavo-vasconcelos-2881b8272" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">🔗 LinkedIn</a>
-        <a href="https://github.com/gustavo856" target="_blank" rel="noopener noreferrer" aria-label="GitHub">💻 GitHub</a>
-      </nav>
-    </header>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gustavo Vasconcelos | Desenvolvedor</title>
 
-    <section class="card">
-      <h2>Objetivo</h2>
-      <p>Atuar como Desenvolvedor Front-End, aplicando conhecimentos em HTML5, CSS3, JavaScript, TypeScript, Bootstrap, React.js, Python, Django, SQL e integração com APIs RESTful no desenvolvimento de soluções web modernas, criativas e funcionais. Interesse em aprimorar habilidades técnicas, aprender novas ferramentas e contribuir com projetos desafiadores e inovadores, tanto em equipe quanto de forma independente.</p>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        fontFamily: {
+          sans: ['Inter', 'sans-serif'],
+        },
+      },
+    }
+  </script>
+</head>
+
+<body class="bg-black text-gray-200">
+
+  <main class="max-w-6xl mx-auto px-4 py-10 space-y-12">
+
+    <!-- HEADER -->
+    <section class="rounded-3xl bg-gradient-to-br from-gray-900 to-gray-800 p-8 border border-gray-700">
+      <h1 class="text-4xl md:text-5xl font-bold text-white">
+        Gustavo Vasconcelos
+      </h1>
+
+      <p class="text-xl text-indigo-400 font-semibold mt-2">
+        Desenvolvedor Front-End / Full Stack
+      </p>
+
+      <p class="text-gray-400 mt-1">
+        Recife - PE • Disponível para oportunidades
+      </p>
+
+      <div class="flex flex-wrap gap-4 mt-6">
+        <a href="mailto:gvasconvelos2021@gmail.com"
+           class="px-5 py-2 bg-indigo-600 rounded-full hover:bg-indigo-700 transition">
+          Email
+        </a>
+
+        <a href="https://www.linkedin.com/in/gustavo-vasconcelos-2881b8272"
+           target="_blank"
+           class="px-5 py-2 border border-indigo-500 rounded-full hover:bg-indigo-600 transition">
+          LinkedIn
+        </a>
+
+        <a href="https://github.com/Gustavodev856"
+           target="_blank"
+           class="px-5 py-2 border border-gray-600 rounded-full hover:bg-gray-800 transition">
+          GitHub
+        </a>
+      </div>
     </section>
 
-    <div class="cols">
-      <section class="card">
-        <h2>Projetos Pessoais</h2>
-        <div class="projects">
-          <article class="project">
-            <h3>Relógio Digital</h3>
-            <p>Projeto interativo que demonstra manipulação de DOM e estilização com CSS moderno.</p>
-            <p><a href="https://github.com/gustavo856/relogio" target="_blank" rel="noopener noreferrer">🔗 github.com/gustavo856/relogio</a></p>
-          </article>
-          <article class="project">
-            <h3>Livraria Digital — Infinite Chapter Bookstore</h3>
-            <p>Projeto fullstack: backend em Flask (Python) com SQL e frontend em ReactJS + TypeScript e CSS, com foco em UI moderna e responsiva.</p>
-            <p><a href="https://github.com/Gustavodev856/LivrariaInfinite" target="_blank" rel="noopener noreferrer">🔗 github.com/Gustavodev856/LivrariaInfinite</a></p>
-          </article>
-        </div>
-      </section>
+    <!-- SOBRE -->
+    <section class="rounded-3xl bg-gray-900 p-8 border border-gray-800">
+      <h2 class="section-title">Sobre mim</h2>
+      <p class="section-text">
+        Desenvolvedor focado em criar aplicações web modernas, performáticas e bem estruturadas.
+        Trabalho com Front-End e Full Stack, utilizando tecnologias atuais como React, TypeScript,
+        Python e Django. Busco crescimento constante e desafios reais.
+      </p>
+    </section>
 
-      <section class="card">
-        <h2>Formação Acadêmica</h2>
-        <ul class="list">
-          <li>Análise e Desenvolvimento de Sistemas — Uniasselvi (Cursando). Previsão de conclusão: 09/2025.</li>
-        </ul>
+    <!-- SKILLS -->
+    <section class="rounded-3xl bg-gray-900 p-8 border border-gray-800">
+      <h2 class="section-title">Tecnologias</h2>
 
-        <h2 style="margin-top:14px">Cursos Complementares</h2>
-        <ul class="list">
-          <li>Python — Gustavo Guanabara (2023) — Concluído</li>
-          <li>Desenvolvedor Web Fullstack — Udemy — Concluído</li>
-          <li>Qualificação Profissional — SENAC Recife — Educação Financeira; Informática Básica; Lógica de Programação; Programação de Sistemas.</li>
-        </ul>
-      </section>
-    </div>
-
-    <section class="card">
-      <h2>Habilidades</h2>
-      <div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
         <span class="pill">HTML5</span>
         <span class="pill">CSS3</span>
         <span class="pill">JavaScript</span>
         <span class="pill">TypeScript</span>
-        <span class="pill">Bootstrap</span>
         <span class="pill">React.js</span>
+        <span class="pill">Tailwind CSS</span>
+        <span class="pill">Bootstrap</span>
         <span class="pill">Python</span>
         <span class="pill">Django</span>
         <span class="pill">SQL</span>
-        <span class="pill">APIs RESTful</span>
+        <span class="pill">APIs REST</span>
+        <span class="pill">Git & GitHub</span>
       </div>
     </section>
 
-    <section class="card">
-      <h2>Informações Adicionais</h2>
-      <ul class="list">
-        <li>Disponibilidade de horário</li>
-        <li>Comprometido com aprendizado contínuo</li>
-        <li>Facilidade de trabalho em equipe</li>
-        <li>Localidade: Morro da Conceição — Recife, PE</li>
+    <!-- PROJETOS -->
+    <section class="rounded-3xl bg-gray-900 p-8 border border-gray-800">
+      <h2 class="section-title">Projetos</h2>
+
+      <div class="grid md:grid-cols-2 gap-6">
+
+        <div class="project-card">
+          <h3 class="project-title">Relógio Digital</h3>
+          <p class="project-text">
+            Relógio digital interativo feito com HTML, CSS e JavaScript,
+            demonstrando lógica e manipulação de DOM.
+          </p>
+          <a href="https://github.com/gustavo856/relogio" target="_blank" class="project-link">
+            Ver no GitHub →
+          </a>
+        </div>
+
+        <div class="project-card">
+          <h3 class="project-title">Livraria Digital – Infinite Chapter</h3>
+          <p class="project-text">
+            Projeto Full Stack com Flask, Python e SQL no backend,
+            React + TypeScript no frontend e layout responsivo.
+          </p>
+          <a href="https://github.com/Gustavodev856/LivrariaInfinite" target="_blank" class="project-link">
+            Ver no GitHub →
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FORMAÇÃO -->
+    <section class="rounded-3xl bg-gray-900 p-8 border border-gray-800">
+      <h2 class="section-title">Formação Acadêmica</h2>
+
+      <div class="project-card">
+        <h3 class="project-title">Análise e Desenvolvimento de Sistemas</h3>
+        <p class="text-gray-400">
+          Faculdade Uniasselvi • 2023 – 2025 (Concluído)
+        </p>
+      </div>
+    </section>
+
+    <!-- CURSOS -->
+    <section class="rounded-3xl bg-gray-900 p-8 border border-gray-800">
+      <h2 class="section-title">Cursos & Qualificações</h2>
+
+      <ul class="list-disc list-inside space-y-2 text-gray-300">
+        <li>Desenvolvedor Web Full Stack – Udemy</li>
+        <li>Curso de Python – Gustavo Guanabara</li>
+        <li>Curso de Qualificação Profissional – SENAC Recife</li>
+        <li>Lógica de Programação e Programação de Sistemas</li>
       </ul>
     </section>
 
-    <footer>
-      Atualizado em 15/08/2025 • Design em HTML + CSS • Pronto para impressão (Ctrl/Cmd+P)
+    <!-- FOOTER -->
+    <footer class="text-center text-gray-500 text-sm py-6">
+      © 2026 • Gustavo Vasconcelos
     </footer>
+
   </main>
+
+  <!-- CLASSES -->
+  <style>
+    .section-title {
+      @apply text-2xl font-bold text-white mb-4;
+    }
+
+    .section-text {
+      @apply text-gray-300 leading-relaxed max-w-4xl;
+    }
+
+    .pill {
+      @apply bg-black border border-gray-700 rounded-full py-2 text-center;
+    }
+
+    .project-card {
+      @apply bg-black border border-gray-700 rounded-2xl p-6 space-y-3;
+    }
+
+    .project-title {
+      @apply text-xl font-semibold text-white;
+    }
+
+    .project-text {
+      @apply text-gray-400;
+    }
+
+    .project-link {
+      @apply text-indigo-400 font-semibold hover:underline;
+    }
+  </style>
+
 </body>
 </html>
